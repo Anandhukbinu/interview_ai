@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="260">
+<style>
+.eye { animation: blink 4s infinite; transform-origin: 120px 108px; }
+.head { animation: sway 5s ease-in-out infinite; transform-origin: 120px 200px; }
+.open { opacity: 0; animation: talk 0.3s TIMES; }
+.closed { animation: hide 0.3s TIMES; }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+@keyframes sway { 0%, 100% { transform: rotate(-1.5deg); } 50% { transform: rotate(1.5deg); } }
+@keyframes talk { 0%, 100% { opacity: 0; } 30%, 70% { opacity: 1; } }
+@keyframes hide { 0%, 100% { opacity: 1; } 30%, 70% { opacity: 0; } }
+</style>
+<path d="M40 260 Q50 195 120 195 Q190 195 200 260 Z" fill="#35577d"/>
+<g class="head">
+<rect x="103" y="165" width="34" height="42" rx="12" fill="#d99f7a"/>
+<ellipse cx="120" cy="105" rx="78" ry="85" fill="#2b1d16"/>
+<ellipse cx="120" cy="115" rx="63" ry="72" fill="#eab38d"/>
+<path d="M57 100 Q62 40 125 42 Q180 45 183 105 Q150 70 120 68 Q90 90 57 100 Z" fill="#2b1d16"/>
+<path d="LEFT_EYEBROW" stroke="#2b1d16" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="RIGHT_EYEBROW" stroke="#2b1d16" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="eye"><circle cx="93" cy="108" r="6" fill="#222"/><circle cx="147" cy="108" r="6" fill="#222"/></g>
+<path d="M120 115 L114 135 L122 137" stroke="#c4835f" stroke-width="3" fill="none"/>
+<path class="closed" d="M100 156 Q120 170 140 156" stroke="#9c3f3f" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse class="open" cx="120" cy="160" rx="15" ry="11" fill="#7a2b2b"/>
+</g>
+</svg>
